@@ -23,7 +23,7 @@ This is a (hopefully complete) list of the jobs which need doing:
 * Make sure the submitters of fixed bugs are mentioned in the "thanks" list in
   xapian-core/AUTHORS.  Check the list for the appropriate milestone::
 
-   https://trac.xapian.org/query?col=id&col=summary&col=reporter&milestone=1.4.12
+   https://trac.xapian.org/query?col=id&col=summary&col=reporter&milestone=2.4.0
 
 * Check for any unfixed bugs on the milestone for the new release, and if they
   aren't blockers, retarget them::
@@ -35,14 +35,14 @@ This is a (hopefully complete) list of the jobs which need doing:
 
   .. code-block:: bash
 
-     xapian-maintainer-tools/git-tag-release 1.4.12
+     xapian-maintainer-tools/git-tag-release 2.4.0
 
   This script also generates tarballs for the new release and copies them
   across to the website.
 
 * Update the wiki:
 
-  Fill in https://trac.xapian.org/wiki/ReleaseOverview/1.4.12
+  Fill in https://trac.xapian.org/wiki/ReleaseOverview/2.4.0
 
   If the next release isn't likely to be in 2 months time, update the roadmap
   at https://trac.xapian.org/wiki/RoadMap with a revised estimated date.
